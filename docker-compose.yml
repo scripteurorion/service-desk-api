@@ -4,7 +4,7 @@ services:
     container_name: pg-service-desk
     environment:
       POSTGRES_USER: root
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in the environment}
+      POSTGRES_PASSWORD: Services2026
       POSTGRES_DB: service_db
     ports:
       - "5433:5433"
