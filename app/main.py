@@ -17,7 +17,7 @@ def health():
 @app.get("/health/db")
 def health_db(db: DbSession):
     try:
-        db.execute("select 1")
+        db.execute(text("select 1"))
         return {
             "status" : "ok",
             "dabatase": "connected"
