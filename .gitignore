@@ -3,10 +3,9 @@
 .env
 .env.*
 !.env.example
-*.txt
+tous_les_fichiers.txt
 scratch/
 tests/
-docker-compose.test.yml
 # Python
 __pycache__/
 *.py[cod]
